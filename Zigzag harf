@@ -1,0 +1,33 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <windows.h>
+
+char x;
+int main()
+{
+    printf("Lutfen bir harf giriniz : ");
+    scanf("%c",&x);
+    while(1){
+    for(int i=0; i<40; i++){
+            Sleep(50);
+        for(int y=0; y<i; y++){
+                printf(" ");
+
+
+                }
+                 printf("%c \n",x);
+
+        }
+    for(int m=40; m>0; m--){
+                Sleep(50);
+        for(int k=0; k<m; k++){
+                printf(" ");
+
+
+                }
+                 printf("%c \n",x);
+
+        }
+
+        }
+}
